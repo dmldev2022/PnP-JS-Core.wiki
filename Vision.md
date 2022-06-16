@@ -1,0 +1,3 @@
+**Simplify SharePoint client side development.**
+
+Through the development of this library, samples, and guidance we aim to make developing for SharePoint clients intuitive - letting the developer focus on what they want to do. These resources will work across the [SharePoint Framework](https://blogs.office.com/2016/05/04/the-sharepoint-framework-an-open-and-connected-platform), SharePoint Add-Ins, and page embedding allowing for the greatest degree of flexibility when designing solutions.

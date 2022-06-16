@@ -1,0 +1,3 @@
+We maintain a [separate project](https://github.com/OfficeDev/PnP/tree/dev/Samples/SharePoint.pnp-js-core) dedicated to providing interactive samples to help you learn the library. These samples are provided in a SharePoint Hosted Add-In you can easily run against a dev site to see how things work. There is also a "playground" where you can make live requests against the API and test out queries to see how things work.
+
+We also encourage the contribution or suggestion of new samples you might find useful. Please [log an issue](https://github.com/OfficeDev/PnP/issues) with your suggestion or submit a pull request with new samples. If you have questions please let us know that as well.
